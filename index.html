@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trisha Karani</title>
+<meta name="description" content="Trisha Karani — Bioinformatics Specialist at the Broad Institute working on machine learning for human genetics and proteomics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #1f2328;
+    --muted: #5b6470;
+    --rule: #e4e1da;
+    --accent: #1d5c63;
+    --accent-soft: #e6f0ef;
+    --max: 760px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181b;
+      --text: #e6e6e3;
+      --muted: #9aa3ad;
+      --rule: #2a2f34;
+      --accent: #7cc4c9;
+      --accent-soft: #1f2f31;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--rule);
+  }
+  nav .inner {
+    max-width: var(--max); margin: 0 auto; padding: 0.75rem 1.5rem;
+    display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center;
+    font-size: 0.875rem;
+  }
+  nav .name { font-weight: 600; color: var(--text); margin-right: auto; }
+  nav a:not(.name) { color: var(--muted); }
+  nav a:not(.name):hover { color: var(--accent); text-decoration: none; }
+
+  main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+  header.hero { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--rule); }
+  .hero h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 600; font-size: 2.6rem; line-height: 1.15; margin: 0 0 0.5rem;
+  }
+  .hero .role { font-size: 1.05rem; color: var(--muted); margin: 0 0 1.5rem; }
+  .hero p.bio { margin: 0 0 1.5rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    padding: 0.4rem 0.85rem; border: 1px solid var(--rule); border-radius: 999px;
+    font-size: 0.875rem; color: var(--text);
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .links svg { width: 15px; height: 15px; fill: currentColor; }
+
+  section { padding: 2.5rem 0 0.5rem; }
+  section h2 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 600; font-size: 1.5rem; margin: 0 0 1.25rem;
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .tags span {
+    background: var(--accent-soft); color: var(--accent);
+    padding: 0.25rem 0.7rem; border-radius: 6px; font-size: 0.85rem; font-weight: 500;
+  }
+
+  .entry { margin-bottom: 1.75rem; }
+  .entry-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .entry h3 { font-size: 1.02rem; font-weight: 600; margin: 0; }
+  .entry .date { color: var(--muted); font-size: 0.875rem; white-space: nowrap; }
+  .entry .org { color: var(--muted); font-size: 0.925rem; margin: 0.1rem 0 0.5rem; }
+  .entry ul { margin: 0.4rem 0 0; padding-left: 1.15rem; }
+  .entry li { margin-bottom: 0.3rem; }
+
+  .pub { margin-bottom: 1.1rem; padding-left: 1rem; border-left: 2px solid var(--rule); }
+  .pub .title { font-weight: 500; }
+  .pub .meta { color: var(--muted); font-size: 0.9rem; }
+  .me { font-weight: 600; }
+  .badge {
+    display: inline-block; margin-left: 0.4rem; padding: 0.05rem 0.55rem;
+    border-radius: 999px; background: var(--accent); color: var(--bg);
+    font-size: 0.75rem; font-weight: 600; vertical-align: middle;
+  }
+
+  footer {
+    max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 3rem;
+    border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem;
+  }
+  @media (max-width: 560px) {
+    .hero h1 { font-size: 2.1rem; }
+    header.hero { padding-top: 2.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a class="name" href="#top">Trisha Karani</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#teaching">Teaching</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <h1>Trisha Karani</h1>
+    <p class="role">Bioinformatics Specialist · Broad Institute, Karczewski Lab</p>
+    <p class="bio">
+      I build machine learning methods for human genetics and proteomics. At the Broad Institute I develop
+      proteomics foundation models for disease prediction, with a focus on privacy, accuracy, and
+      generalizability, and lead an automated benchmarking framework for variant effect predictors.
+      I hold an M.S.E. in Computer Science and a B.S. in Biomedical Engineering and Computer Science
+      from Johns Hopkins University.
+    </p>
+    <div class="links">
+      <a href="mailto:trisha.karani@outlook.com">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Email
+      </a>
+      <a href="https://www.linkedin.com/in/trishakarani/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/tkarani1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        GitHub
+      </a>
+      <a href="Trisha_Karani_CV.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v2H8v-2zm0 4h8v2H8v-2z"/></svg>
+        CV (PDF)
+      </a>
+    </div>
+  </header>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <div class="tags">
+      <span>Machine learning for genomics</span>
+      <span>Variant effect prediction</span>
+      <span>Proteomics &amp; disease prediction</span>
+      <span>Privacy-preserving ML</span>
+      <span>Benchmarking &amp; evaluation methodology</span>
+      <span>Biomedical data science</span>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Bioinformatics Specialist I</h3><span class="date">Sep 2024 – Present</span></div>
+      <p class="org">Broad Institute, Karczewski Lab · Cambridge, MA</p>
+      <ul>
+        <li>Developing proteomics ML foundation models for disease prediction; assessing privacy, accuracy, and generalizability of models.</li>
+        <li>Leading development of an automated, scalable benchmarking framework for variant effect predictors, resolving gaps in benchmark coverage, train-test circularity, and evaluation methodology.</li>
+        <li>Curated genomic evaluation datasets across Broad, MGH, Harvard, and gnomAD.</li>
+        <li>Presented research at the American Society of Human Genetics (ASHG) Annual Meeting in 2025 and 2026.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Machine Learning Intern</h3><span class="date">Jun 2024 – Aug 2024</span></div>
+      <p class="org">AbbVie, Research and Development · Waukegan, IL</p>
+      <ul>
+        <li>Developed supervised ML models combining historical experimental data with chemical features to support study design and data-driven R&amp;D decisions.</li>
+        <li>Designed and built an interactive web application integrating Oracle-backed datasets, model predictions, and scientific visualizations.</li>
+        <li>Presented work at in-company forums and a poster presentation.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Project Co-Lead, KneeHab Design Team</h3><span class="date">Mar 2022 – Jun 2023</span></div>
+      <p class="org">JHU Department of Biomedical Engineering · Baltimore, MD</p>
+      <ul>
+        <li>Led clinical needs discovery with orthopedic surgeons, translating unmet needs in ACL rehabilitation into engineering requirements for an implantable sensor measuring knee stress and strain.</li>
+        <li>Led an 8-member multidisciplinary engineering team through concept development and iterative prototyping.</li>
+        <li>Designed and conducted 10 benchtop verification and validation tests, documenting findings in an FDA-compliant Design History File.</li>
+        <li>Presented the prototype and root-cause analysis to faculty and industry stakeholders at JHU Design Day 2023.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Senior Engineer, FiOR Design Team</h3><span class="date">Mar 2021 – Dec 2022</span></div>
+      <p class="org">JHU Department of Biomedical Engineering · Baltimore, MD</p>
+      <ul>
+        <li>Designed and prototyped an embedded oxygen monitoring system with an automated safety shutoff to reduce surgical fire risk.</li>
+        <li>Led research into the relationship between anesthesiology machine readings and surgical fire risk.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Summer Undergraduate Research Assistant</h3><span class="date">Jun 2021 – Aug 2021</span></div>
+      <p class="org">Mayo Clinic, Lujan Lab · Rochester, MN</p>
+      <ul>
+        <li>Developed an automated deep learning pipeline for markerless pose estimation across 300+ rodent gait videos.</li>
+        <li>Collaborated with behavioral scientists to identify anatomically relevant landmarks.</li>
+        <li>Built Python pipelines extracting gait metrics from pose predictions, enabling reproducible quantification of Parkinson's-associated motor changes.</li>
+        <li>Presented findings at the Mayo SURF poster fair.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head"><h3>Undergraduate Research Assistant</h3><span class="date">Jul 2020 – Dec 2020</span></div>
+      <p class="org">Johns Hopkins University, Trayanova Lab · Baltimore, MD</p>
+      <ul>
+        <li>Developed 2D tissue simulations to determine the effect of pathological structures on cardiac electrical propagation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="pub">
+      <div class="title">Inference of elevated mutation rates and variant effects using 700k exomes</div>
+      <div class="meta">Kar P, Moldovan M, Guez J, Nazeen S, Goodrich JK, <span class="me">Karani T</span>, et al. (2026) · Submitted</div>
+    </div>
+    <div class="pub">
+      <div class="title">Human genetic benchmarks reveal and improve the biological components of missense variant prediction</div>
+      <div class="meta">Guez J, <span class="me">Karani T</span>, et al. · In preparation</div>
+    </div>
+
+    <h2 style="margin-top:2rem">Conference Presentations</h2>
+    <div class="pub">
+      <div class="title">Developing Private and Accurate ML Models for Disease Prediction using Proteomics Data <span class="badge">Reviewer's Choice Award</span></div>
+      <div class="meta"><span class="me">Karani T</span>, et al. (2026) · Poster, American Society of Human Genetics (ASHG), Montreal, QC</div>
+    </div>
+    <div class="pub">
+      <div class="title">Missense predictors exhibit different performance depending on application, gene, and trait</div>
+      <div class="meta"><span class="me">Karani T</span>, et al. (2025) · Poster, American Society of Human Genetics (ASHG), Boston, MA</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="entry-head"><h3>Deep Learning for Genetic Ancestry Classification</h3><span class="date">Aug 2023 – Dec 2023</span></div>
+      <ul>
+        <li>Trained a deep learning model to predict biogeographic ancestry from SNP genomic data.</li>
+        <li>Benchmarked against PCA, UMAP, t-SNE, and Random Forest, achieving 10% higher classification accuracy and identifying the most informative variants through feature importance analysis.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Supervised Surgical Robot Image Segmentation</h3><span class="date">Jan 2023 – May 2023</span></div>
+      <ul>
+        <li>Developed deep learning models for semantic segmentation of endoscopic surgical images across 13 tissue and instrument classes.</li>
+        <li>Implemented and evaluated U-Net and FCN architectures with data augmentation, reaching 90% segmentation accuracy.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head"><h3>M.S.E. in Computer Science</h3><span class="date">May 2025</span></div>
+      <p class="org">Johns Hopkins University · Baltimore, MD</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>B.S. in Biomedical Engineering and Computer Science</h3><span class="date">May 2023</span></div>
+      <p class="org">Johns Hopkins University · Baltimore, MD</p>
+    </div>
+    <p style="color:var(--muted);font-size:0.925rem;margin-top:-0.5rem">
+      <strong style="color:var(--text);font-weight:500">Relevant coursework:</strong>
+      Artificial Intelligence, Machine Learning, Deep Learning, Databases, Algorithms, Computational Genomics,
+      Sketching &amp; Indexing for Sequences, Biomedical Data Science, Precision Care Medicine
+    </p>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <div class="entry">
+      <div class="entry-head"><h3>Undergraduate Teaching Assistant</h3><span class="date">Jan 2021 – Dec 2021</span></div>
+      <p class="org">Johns Hopkins University, Department of Computer Science</p>
+      <ul>
+        <li>Provided in-class support for 30 undergraduate students per semester; led weekly office hours and review sessions.</li>
+        <li>Collaborated with professors and TAs on student learning needs and fair grading.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Linear Algebra and Differential Equations Student Leader</h3><span class="date">Aug 2020 – Dec 2020</span></div>
+      <p class="org">Johns Hopkins University Student Services</p>
+      <ul>
+        <li>Taught linear algebra and differential equations fundamentals to 12 undergraduates weekly.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="yr">2026</span> Trisha Karani · <a href="mailto:trisha.karani@outlook.com">trisha.karani@outlook.com</a>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
